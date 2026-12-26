@@ -4,12 +4,14 @@ Takes an audio file (in WAV, MP3, or most other formats) and a title and convert
 
 ## Requirements
 - `ffmpeg` version 7.1 or later. See [https://ffmpeg.org/download.html](https://ffmpeg.org/download.html)
-- Optional: Python version 3.8 or later. No third-party libraries are used, no `pip install` required.
-  - On Windows, the embeddable version of Python is sufficient. See [https://www.python.org/downloads/](https://www.python.org/downloads/)
-- If using the script: an internet connection, so the script can reach the free [DummyImage.com](https://dummyimage.com) API.
+- If using the Python script:
+  - Python version 3.8 or later. See [https://www.python.org/downloads/](https://www.python.org/downloads/)
+  - No third-party libraries are used, no `pip install` required
+  - On Windows, the embeddable version of Python is sufficient
+  - An internet connection, so the script can reach the free [DummyImage.com](https://dummyimage.com) API 
 
 ## What the script does
-1. Takes your title text and displays it for the duration of the video as a 1920x1080 pixel title card.
+1. Converts your title text to a 1920x1080 pixel title card displayed for the duration of the video.
 2. Cleans the audio using `ffmpeg`.
 3. Combines image and audio using `ffmpeg` into a H.264/AAC `.mp4` file.
 4. Deletes the downloaded cover image and processed audio files from previous steps.
@@ -27,17 +29,13 @@ For example:
 python3 audio_to_youtube.py my_track.wav "My Title"
 ```
 
-On Windows, use `python` instead of `python3`.
-
 The above generates a `my_title.mp4` file in the same directory as the script.
+
+On Windows, use `python` instead of `python3`.
 
 ---
 
 ### Using only `ffmpeg` without Python
-
-You can achieve the same results using only `ffmpeg`.
-
-You will run `ffmpeg` twice, with different parameters each time.
 
 #### 1. Process the input audio file
 
@@ -76,4 +74,4 @@ Whether using the Python script or only `ffmpeg`, the input audio is processed a
 - cuts low-end noise below 80 Hz
 - adds a mild presence boost
 - normalizes loudness to `-16 LUFS`
-- applies short fades in and out:
+- applies short fades in and out
