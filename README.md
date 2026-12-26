@@ -2,6 +2,8 @@
 
 Takes an audio file (in WAV, MP3, or most other formats) and a title and converts them to an MP4 video to share on platforms like YouTube.
 
+For the full hardware and software workflow behind this script, see [mosspress.net/audio-to-youtube](https://mosspress.net/audio-to-youtube).
+
 ## Requirements
 - `ffmpeg` version 7.1 or later. See [https://ffmpeg.org/download.html](https://ffmpeg.org/download.html)
 - If using the Python script:
@@ -75,3 +77,7 @@ Whether using the Python script or only `ffmpeg`, the input audio is processed a
 - adds a mild presence boost
 - normalizes loudness to `-16 LUFS`
 - applies short fades in and out
+
+---
+
+*Built by [Moss Press](https://mosspress.net).*
